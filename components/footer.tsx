@@ -150,10 +150,6 @@ function FooterNav() {
       url: "/feedback",
     },
     {
-      title: t("registration"),
-      url: "/ticket",
-    },
-    {
       title: t("partners"),
       url: "/partners",
     },

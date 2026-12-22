@@ -39,10 +39,6 @@ export function NavLink({ className, onClick }: NavLinKProps) {
       url: "/feedback",
     },
     {
-      title: t("tickets"),
-      url: "/ticket",
-    },
-    {
       title: locale === "fr" ? "PLANIFIER" : "PLAN",
       url: "/info",
     },

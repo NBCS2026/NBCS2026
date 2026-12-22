@@ -1,18 +1,10 @@
 {
   "home": {
     "top_text": "5th National Black Canadians Summit",
-    "book_button": "Register here",
     "pretitle": "5TH NATIONAL BLACK CANADIANS SUMMIT",
     "title": "MOVING FORWARD TOGETHER",
     "post_titleOne": "September 18–20, 2026",
     "post_titleTwo": "Winnipeg, Manitoba",
-    "title_button": "Register Here",
-    "count_lineOne": "The countdown is on !",
-    "count_lineTwo": "In the months ahead, we will gather to celebrate, connect, and move forward together. ",
-    "count_day": "DAYS",
-    "count_hour": "HOURS",
-    "count_min": "MINUTES",
-    "count_sec": "SECONDS",
     "about_lineRed": "The National Black Canadians Summit",
     "about_lineOne": "is more than a conference — it is a national movement.",
     "about_lineTwo": "Over three days, Black communities and allies from across Canada come together to engage in meaningful dialogue, share powerful stories, and explore solutions to the systemic challenges facing Black communities. Through keynote conversations, workshops, artistic performances, and community gatherings, the National Black Canadians Summit fosters connection, inspiration, and collective action.",
@@ -29,16 +21,11 @@
     "section2_lineFourA": "Moving forward together",
     "section2_lineFourB": " toward justice also means embarking on paths of healing. It means strengthening our collective capacities for resistance, resilience, and self-determination.",
     "section2_button": "EXPLORE WINNIPEG",
-    "ticket_registration": "Registration",
-    "ticket_title": "NATIONAL BLACK CANADIANS SUMMIT 2026",
-    "seat_title_part1": "YOUR SEAT AT THE",
-    "seat_title_part2": "SUMMIT",
     "location_title": "Location",
     "location_venue": "RBC Convention Centre Winnipeg",
     "location_address": "375 York Ave, Winnipeg, MB R3C 3J3, Canada"
   },
   "about": {
-    "book_button": "Register here",
     "pretitle": "ABOUT THE NATIONAL BLACK CANADIANS SUMMIT",
     "title": "MUCH MORE THAN JUST AN EVENT",
     "post_titleOne": "The National Black Canadians Summit is more than a conference — it is a national movement.",
@@ -84,7 +71,6 @@
     "news_content": "Stay updated with the latest developments, speaker announcements, and important information about the upcoming summit. Don't miss out on any exciting updates."
   },
   "program": {
-    "book_button": "Register here",
     "pretitle": "",
     "title": "THREE DAYS. ONE PURPOSE.",
     "post_titleOne": "",
@@ -127,7 +113,6 @@
     "day_3_program_3": "SUMMIT CLOSING CEREMONY"
   },
   "media": {
-    "book_button": "Register here",
     "pretitle": "MEDIA PAGE",
     "title": "THREE DAYS. ONE STORY.",
     "post_titleOne": "From powerful dialogue to unforgettable performances - explore the moments that shaped the summit.",
@@ -143,7 +128,6 @@
     "text_nine": "NBCS 2025."
   },
   "info": {
-    "book_button": "Register here",
     "pretitle": "INFO PAGE",
     "title": "ONE PLACE. EVERY DETAIL.",
     "post_title": "From venue access to travel tips - everything you need to arrive prepared and feel supported. Navigate the summit with clarity and confidence.",
@@ -213,7 +197,6 @@
     "venue_title": "Location & Venue Details"
   },
   "contact": {
-    "book_button": "Register here",
     "pretitle": "CONTACT PAGE",
     "title": "HAVE A QUESTION, SUGGESTION, OR JUST WANT TO CONNECT?",
     "post_title": "We’re here to help - before, during, and after the summit.",
@@ -246,7 +229,6 @@
     "text_twentySeven": "SUBSCRIBE"
   },
   "partners": {
-    "book_button": "Register here",
     "title": "SPONSORS  &  PARTNERS",
     "text_one": "OUR PARTNERS",
     "text_two": "SPONSORS AND",
@@ -270,7 +252,6 @@
     "summit_week": "SIDE EVENTS",
     "exhibitors": "EXHIBITORS",
     "feedback": "FEEDBACK",
-    "tickets": "REGISTRATION",
     "partners": "PARTNERS",
     "media": "MEDIA",
     "info": "INFO",
@@ -299,21 +280,6 @@
     "media": "Media",
     "info": "Information",
     "partners": "Partners",
-    "contact": "Contact",
-    "registration": "Registration"
-  },
-  "tickets": {
-    "689387": {
-      "name": "Youth Pass (Ages 18–30)",
-      "description": "Full access to all Summit programming (including Gala)."
-    },
-    "689392": {
-      "name": "Early Bird General Pass (30+, Summit Only)",
-      "description": "Access to all Summit sessions and activities. Does not include Gala ticket."
-    },
-    "689393": {
-      "name": "Early Bird General Pass (30+, Summit + Gala)",
-      "description": "Full access to all Summit programming including the Opening Gala."
-    }
+    "contact": "Contact"
   }
 }

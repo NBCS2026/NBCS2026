@@ -78,12 +78,11 @@ test('a direct cross-day anchor wins over a stale day query', () => {
   assert.equal(programDayFromUrl(new URL('https://example.test/fr/program?day=1#day3-closing-ceremony')),3);
   assert.equal(programDayFromUrl(new URL('https://example.test/en/program?day=99')),1);
 });
-test('the ceremony waitlist links to the registration form in both languages', () => {
+test('the archived opening ceremony has no waitlist in either language', () => {
   for(const locale of ['en','fr']) {
     const ceremony=getOpeningCeremony(locale);
     assert.equal(ceremony.id,'opening-ceremony');
-    assert.equal(ceremony.action.url,`/${locale}/ticket#opening-ceremony-rsvp`);
-    assert.match(ceremony.action.label,locale==='fr' ? /liste d’attente/ : /Waitlist/);
+    assert.equal(ceremony.action, undefined);
     assert.equal(ceremony.location,'Hall C');
   }
 });
@@ -190,7 +189,8 @@ test('search metadata uses unique canonical URLs and reciprocal bilingual altern
     assert.equal(metadata.alternates.languages[locale === 'en' ? 'en-CA' : 'fr-CA'], metadata.alternates.canonical);
     assert(!metadata.alternates.canonical.includes('?'));
   }
-  assert.equal(urls.size, 22);
+  assert.equal(urls.size, 20);
+  assert(!SEARCH_PAGES.some(page => page.path === '/ticket'));
   const sitemap = require('../app/sitemap.ts').default();
   assert.deepEqual(new Set(sitemap.map(x=>x.url)), urls);
 });

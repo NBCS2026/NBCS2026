@@ -4,7 +4,6 @@ import { useParams } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { Arrow } from "@/components/arrow";
 import { CollagePlaceholder } from "@/components/collage-placeholder";
-import { CountDown } from "@/components/countdown";
 import { FeaturedSummitVideo } from "@/components/featured-summit-video";
 import { Footer } from "@/components/footer";
 import { HomeCollage } from "@/components/home-collage";
@@ -85,23 +84,9 @@ export default function Page() {
             {t("post_titleOne")} <br />
             {t("post_titleTwo")}
           </p>
-          <Button
-            onClick={() => router.push("/ticket")}
-            className="text-[#FBFAFA] bg-transparent border hover:bg-white hover:text-light-red transition-colors cursor-pointer rounded-full h-[44px] sm:h-[50px] px-6 sm:px-8 py-[18px] sm:py-[21px] text-[16px] sm:text-[18px] backdrop-blur-xs group home-hero-button"
-          >
-            {t("title_button")}
-            <Arrow className="group-hover:text-light-red" />
-          </Button>
         </div>
       </div>
-      <main id="main-content" tabIndex={-1} className="bg-white rounded-t-2xl pt-14">
-        <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 max-w-[1440px] 2xl:max-w-[1600px] 3xl:max-w-[1800px] 4xl:max-w-[2400px] px-5 2xl:px-8 3xl:px-16 4xl:px-24 mx-auto justify-between items-center mb-16 sm:mb-24 md:mb-4 lg:mb-4 gap-6 md:gap-8 2xl:gap-12 3xl:gap-16 4xl:gap-20">
-          <div className="text-[clamp(16px,1.82vw,28px)] text-center xl:text-start text-light-gray ">
-            <p className="text-light-red font-bold">{t("count_lineOne")}</p>
-            <p className="leading-[1.10]">{t("count_lineTwo")}</p>
-          </div>
-          <CountDown t={t} />
-        </section>
+      <main id="main-content" tabIndex={-1} className="bg-white rounded-t-2xl">
         <FeaturedSummitVideo locale={locale} />
         <section className="max-w-[1440px] 2xl:max-w-[1600px] 3xl:max-w-[1800px] 4xl:max-w-[2400px] mx-auto px-5 2xl:px-8 3xl:px-16 4xl:px-24 mb-16 sm:mb-24 md:mb-32">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-12 lg:gap-14 2xl:gap-16 3xl:gap-16 4xl:gap-20">

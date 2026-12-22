@@ -356,10 +356,6 @@ export const DAY1_SCHEDULE_FR: ScheduleBlock[] = [
     title: "Cérémonie d'ouverture",
     location: "Hall C",
     description: "Programme",
-    action: {
-      label: "Rejoindre la liste d’attente du gala de la cérémonie d’ouverture",
-      url: "/fr/ticket#opening-ceremony-rsvp",
-    },
     segments: [
       {
         title:

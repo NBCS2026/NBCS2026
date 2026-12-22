@@ -359,10 +359,6 @@ export const DAY1_SCHEDULE: ScheduleBlock[] = [
     title: "Opening Ceremony",
     location: "Hall C",
     description: "Opening Ceremony Program",
-    action: {
-      label: "Join the Opening Ceremony Gala Waitlist",
-      url: "/en/ticket#opening-ceremony-rsvp",
-    },
     segments: [
       {
         title: "Opening Ceremony Video",

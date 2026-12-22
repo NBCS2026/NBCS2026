@@ -1,18 +1,10 @@
 {
   "home": {
     "top_text": "5e Sommet pancanadien des communautés noires",
-    "book_button": "S'inscrire",
     "pretitle": "5e SOMMET PANCANADIEN DES COMMUNAUTÉS NOIRES",
     "title": "ENSEMBLE, ALLONS DE L'AVANT",
     "post_titleOne": "RBC CONVENTION CENTRE WINNIPEG, MANITOBA",
     "post_titleTwo": "18–20 septembre 2026",
-    "title_button": "Inscrivez-vous dès maintenant",
-    "count_lineOne": "Le compte à rebours est lancé !",
-    "count_lineTwo": "Au cours des prochains mois, nous nous réunirons pour célébrer, créer des liens et aller de l'avant ensemble. ",
-    "count_day": "JOURS",
-    "count_hour": "HEURES",
-    "count_min": "MINUTES",
-    "count_sec": "SECONDES",
     "about_lineRed": "Le Sommet pancanadien des communautés noires",
     "about_lineOne": "est plus qu’une conférence ; c’est un mouvement national.",
     "about_lineTwo": "Pendant trois jours, les communautés noires et leurs alliés de tout le Canada se réunissent pour engager un dialogue constructif, partager des témoignages poignants et explorer des solutions aux défis systémiques auxquels elles sont confrontées. À travers des discours, des ateliers, des performances artistiques et des rassemblements communautaires, le Sommet pancanadien des communautés noires favorise les liens, l'inspiration et l'action collective.",
@@ -29,16 +21,11 @@
     "section2_lineFourA": "« Ensemble, allons de l'avant »",
     "section2_lineFourB": " vers la justice, c'est aussi emprunter des chemins de guérison. C'est renforcer nos capacités collectives de résistance, de résilience et d'autodétermination.",
     "section2_button": "EXPLORER WINNIPEG",
-    "ticket_registration": "Inscription",
-    "ticket_title": "SOMMET PANCANADIEN DES COMMUNAUTÉS NOIRES 2026",
-    "seat_title_part1": "VOTRE PLACE AU",
-    "seat_title_part2": "SOMMET",
     "location_title": "Détails du lieu",
     "location_venue": "Centre des congrès RBC de Winnipeg",
     "location_address": "375, avenue York, Winnipeg, MB R3C 3J3, Canada"
   },
   "about": {
-    "book_button": "S'inscrire",
     "pretitle": "À PROPOS DU SOMMET PANCANADIEN DES COMMUNAUTÉS NOIRES",
     "title": "BIEN PLUS QU’UN ÉVÉNEMENT",
     "post_titleOne": "Le Sommet pancanadien des communautés noires est plus qu’une conférence ; c’est un mouvement national.",
@@ -84,7 +71,6 @@
     "news_content": "Restez informé des derniers développements, des annonces de conférenciers et des informations importantes sur le prochain sommet. Ne manquez aucune mise à jour passionnante."
   },
   "program": {
-    "book_button": "S'inscrire",
     "pretitle": "",
     "title": "TROIS JOURS. UN SEUL BUT.",
     "post_titleOne": "",
@@ -127,7 +113,6 @@
     "day_3_program_3": "CÉRÉMONIE DE CLÔTURE DU SOMMET"
   },
   "media": {
-    "book_button": "S'inscrire",
     "pretitle": "PAGE MÉDIA",
     "title": "TROIS JOURS. UNE HISTOIRE.",
     "post_titleOne": "Des dialogues percutants aux performances inoubliables, découvrez les moments forts de ce sommet.",
@@ -143,7 +128,6 @@
     "text_nine": "SPCN 2025."
   },
   "info": {
-    "book_button": "S'inscrire",
     "pretitle": "PAGE D'INFORMATION",
     "title": "UN SEUL ENDROIT. CHAQUE DÉTAIL.",
     "post_title": "De l'accès au site aux conseils de voyage, tout ce dont vous avez besoin pour arriver préparé et vous sentir soutenu. Abordez le sommet avec clarté et confiance.",
@@ -213,7 +197,6 @@
     "venue_title": "Lieu et détails du site"
   },
   "contact": {
-    "book_button": "S'inscrire",
     "pretitle": "PAGE DE CONTACT",
     "title": "VOUS AVEZ UNE QUESTION, UNE SUGGESTION OU VOUS SOUHAITEZ SIMPLEMENT ENTRER EN CONTACT ?",
     "post_title": "Nous sommes là pour vous aider – avant, pendant et après le sommet.",
@@ -241,7 +224,6 @@
   },
   "partners": {
     "title": "NOS COMMANDITAIRES &  PARTENAIRES",
-    "book_button": "S'inscrire",
     "text_one": "NOS PARTENAIRES",
     "text_two": "SPONSORS ET",
     "text_three": "PARTENAIRES",
@@ -264,7 +246,6 @@
     "summit_week": "ÉVÉNEMENTS PARALLÈLES",
     "exhibitors": "EXPOSANTS",
     "feedback": "COMMENTAIRES",
-    "tickets": "INSCRIPTION",
     "media": "MÉDIAS",
     "info": "INFOS",
     "info_line1": "HÉBERGEMENT",
@@ -293,21 +274,6 @@
     "summit_week": "Événements parallèles",
     "exhibitors": "Exposants",
     "feedback": "Commentaires",
-    "partners": "Partenaires",
-    "registration": "Inscription"
-  },
-  "tickets": {
-    "689387": {
-      "name": "Passe Jeunesse (18–30 ans)",
-      "description": "Accès complet à toute la programmation du Sommet (y compris le Gala)."
-    },
-    "689392": {
-      "name": "Passe Général Tarif Préférentiel (30+, Sommet seulement)",
-      "description": "Accès à toutes les séances et activités du Sommet. N'inclut pas le billet pour le Gala."
-    },
-    "689393": {
-      "name": "Passe Général Tarif Préférentiel (30+, Sommet + Gala)",
-      "description": "Accès complet à toute la programmation du Sommet, y compris le Gala d'ouverture."
-    }
+    "partners": "Partenaires"
   }
 }
